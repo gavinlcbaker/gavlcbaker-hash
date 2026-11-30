@@ -7,7 +7,7 @@ From Guam. Founder of MAGFootballCo, Menlo soccer (D2), former Guam U17 national
 ## Projects
 
 **[AI Internship Research System](https://github.com/gavlcbaker-hash/ai-internship-search-system)**
-A scheduled AI agent finds and verifies internship postings, a dashboard ranks 200+ roles by estimated odds and plans what to send each day, and a Python builder makes a tailored resume and cover letter for each role. Built with Claude Code.
+A scheduled AI agent finds and verifies internship postings, a dashboard ranks 200+ roles by estimated odds and plans what to send each day, and a Python builder makes a tailored resume and cover letter for each role. Built with Claude Code. [Live demo](https://gavlcbaker-hash.github.io/ai-internship-search-system/dashboard/demo.html)
 `Claude Code` `AI agents` `Python` `JavaScript` `Product design`
 
 **[MAG26 Tourney site](https://github.com/gavlcbaker-hash/mag26-tourney-site)** · [magfootballco.com](https://magfootballco.com)
